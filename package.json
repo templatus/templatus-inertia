@@ -41,7 +41,7 @@
     "eslint-plugin-svelte": "^3.24.1",
     "jsdom": "^31.0.1",
     "playwright": "^1.65.1",
-    "prettier": "^3.10.1",
+    "prettier": "^3.10.2",
     "prettier-plugin-svelte": "^4.2.0",
     "prettier-plugin-tailwindcss": "^0.8.1",
     "size-limit": "^14.3.0",
