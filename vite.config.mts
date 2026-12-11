@@ -36,7 +36,7 @@ export default defineConfig({
   },
   server: {
     hmr: {
-      host: 'vite.templatus-inertia.test',
+      host: 'vite.templatus-inertia.localhost',
       clientPort: 443,
     },
   },

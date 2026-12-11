@@ -37,7 +37,7 @@ Rails.application.configure do
   config.action_mailer.perform_caching = false
 
   # Set localhost to be used by links generated in mailer templates.
-  config.action_mailer.default_url_options = { host: 'templatus-inertia.test' }
+  config.action_mailer.default_url_options = { host: 'templatus-inertia.localhost' }
 
   # Print deprecation notices to the Rails logger.
   config.active_support.deprecation = :log
