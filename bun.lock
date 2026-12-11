@@ -9,7 +9,7 @@
         "@inertiajs/svelte": "^3.11.0",
         "@plausible-analytics/tracker": "^0.4.7",
         "@rails/actioncable": "^8.1.401",
-        "@tabler/icons-svelte": "^3.55.0",
+        "@tabler/icons-svelte": "^3.56.0",
         "timeago.js": "^4.3.1",
       },
       "devDependencies": {
@@ -179,9 +179,9 @@
 
     "@sveltejs/vite-plugin-svelte": ["@sveltejs/vite-plugin-svelte@7.3.3", "", { "dependencies": { "obug": "^3.0.0", "vitefu": "^1.1.2" }, "peerDependencies": { "svelte": "^5.46.4", "vite": "^8.0.0-beta.7 || ^8.0.0" } }, "sha512-DRlbdAR4JPByiz+9MIUCS101Mx5xLHRAdj85qc0QJurwjsaS+0wt+pyDPqi7iN957mo+LqVqgKeN/F9iv7vqeQ=="],
 
-    "@tabler/icons": ["@tabler/icons@3.55.0", "", {}, "sha512-ngGMQcduaI9os/6YY7tcWaJamGBNSwZXdpPtfuqw+zV42//tb1JFMZNqJoFeXnLQU9EwHqX9UfR9vxUodNKZkg=="],
+    "@tabler/icons": ["@tabler/icons@3.56.0", "", {}, "sha512-kQ5lou/qy7PxE6DekLxGWC/DV9F2OXEwDBQ/RhSc7NbB/XvZijZBLFGLHvPJRcKabqjKgCkR3VhbasZe1eaM9w=="],
 
-    "@tabler/icons-svelte": ["@tabler/icons-svelte@3.55.0", "", { "dependencies": { "@tabler/icons": "3.55.0" }, "peerDependencies": { "svelte": ">=3 <6 || >=5.0.0-next.0" } }, "sha512-RUl31XyWqzH/o8ye1Me7KqrfeGN66Xd4rckEmPYCLlJqcY6S3V5mpk89JsLvorUhKJrNjp2SSYLckX8IebpCuA=="],
+    "@tabler/icons-svelte": ["@tabler/icons-svelte@3.56.0", "", { "dependencies": { "@tabler/icons": "3.56.0" }, "peerDependencies": { "svelte": ">=3 <6 || >=5.0.0-next.0" } }, "sha512-IXQcWL55Y2RZMGT9CN7tKATpLiTWvcA/LZJFpvsh2DsEeLqPbNwiK/ybpfBsfTQZIZTWmpFkyOOhiV/izlS3+Q=="],
 
     "@tailwindcss/forms": ["@tailwindcss/forms@0.5.11", "", { "dependencies": { "mini-svg-data-uri": "^1.2.3" }, "peerDependencies": { "tailwindcss": ">=3.0.0 || >= 3.0.0-alpha.1 || >= 4.0.0-alpha.20 || >= 4.0.0-beta.1" } }, "sha512-h9wegbZDPurxG22xZSoWtdzc41/OlNEUQERNqI/0fOwa2aVlWGu7C35E/x6LDyD3lgtztFSSjKZyuVM0hxhbgA=="],
 
