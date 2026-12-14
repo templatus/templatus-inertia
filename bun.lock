@@ -30,7 +30,7 @@
         "@vitest/coverage-v8": "^5.1.2",
         "acorn": "^8.19.0",
         "eslint": "^10.16.0",
-        "eslint-config-prettier": "^10.1.9",
+        "eslint-config-prettier": "^10.2.0",
         "eslint-plugin-prettier": "^5.5.7",
         "eslint-plugin-svelte": "^3.24.1",
         "jsdom": "^31.0.1",
