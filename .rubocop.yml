@@ -7,7 +7,7 @@ plugins:
   - rubocop-rspec_rails
 
 AllCops:
-  TargetRubyVersion: 4.0
+  TargetRubyVersion: 4.1
   Exclude:
     - app/javascript/**/*
     - bin/**/*
