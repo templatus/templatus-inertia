@@ -4,10 +4,11 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "format": "prettier . --write --plugin=@prettier/plugin-ruby --plugin=prettier-plugin-tailwindcss",
+    "format": "bun fmt",
+    "format:check": "bun fmt --check",
     "test": "vitest",
-    "lint": "eslint --cache .",
-    "tsc": "tsc --noEmit",
+    "lint": "bun lint",
+    "check": "bun check",
     "size": "bun run size-limit"
   },
   "dependencies": {
@@ -20,7 +21,6 @@
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "@prettier/plugin-ruby": "^4.0.4",
     "@size-limit/file": "^14.3.0",
     "@sveltejs/vite-plugin-svelte": "^7.4.0",
     "@tailwindcss/forms": "^0.5.11",
@@ -31,19 +31,12 @@
     "@testing-library/user-event": "^14.6.15",
     "@tsconfig/svelte": "^5.0.9",
     "@types/rails__actioncable": "^8.0.3",
-    "@typescript-eslint/eslint-plugin": "^8.77.0",
-    "@typescript-eslint/parser": "^8.77.0",
     "@vitest/coverage-v8": "^5.1.2",
     "acorn": "^8.19.2",
     "eslint": "^10.17.0",
-    "eslint-config-prettier": "^10.2.0",
-    "eslint-plugin-prettier": "^5.5.7",
     "eslint-plugin-svelte": "^3.24.1",
     "jsdom": "^31.3.0",
     "playwright": "^1.65.2",
-    "prettier": "^3.10.3",
-    "prettier-plugin-svelte": "^4.2.0",
-    "prettier-plugin-tailwindcss": "^0.8.1",
     "size-limit": "^14.3.0",
     "svelte": "^5.63.0",
     "tailwindcss": "^4.3.5",
@@ -65,6 +58,6 @@
     }
   ],
   "engines": {
-    "bun": "1.4.x"
+    "bun": "1.5.x"
   }
 }

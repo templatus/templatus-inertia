@@ -72,10 +72,8 @@ describe 'Clicks' do
       expect_inertia.to have_exact_props(
         total: 1,
         items: [click.as_json],
-        flash: {
-        },
-        errors: {
-        },
+        flash: {},
+        errors: {},
       )
     end
   end

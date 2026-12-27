@@ -2,23 +2,20 @@ import globals from 'globals';
 
 import eslint from '@eslint/js';
 import tseslint from 'typescript-eslint';
-import tsParser from '@typescript-eslint/parser';
 
-import pluginPrettierRecommended from 'eslint-plugin-prettier/recommended';
 import pluginSvelte from 'eslint-plugin-svelte';
 import svelteParser from 'svelte-eslint-parser';
 
 export default [
   eslint.configs.recommended,
   ...tseslint.configs.recommended,
-  pluginPrettierRecommended,
 
   {
     files: ['**/*.svelte', '*.svelte'],
     languageOptions: {
       parser: svelteParser,
       parserOptions: {
-        parser: tsParser,
+        parser: tseslint.parser,
       },
     },
   },

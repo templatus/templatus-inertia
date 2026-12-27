@@ -35,9 +35,10 @@ module Templatus
     # config.time_zone = "Central Time (US & Canada)"
     # config.eager_load_paths << Rails.root.join("extras")
 
-    config.exceptions_app = ->(env) do
-      ExceptionsController.action(:show).call(env)
-    end
+    config.exceptions_app =
+      lambda { |env|
+        ExceptionsController.action(:show).call(env)
+      }
 
     config.time_zone = ENV.fetch('TIME_ZONE', 'Berlin')
 
